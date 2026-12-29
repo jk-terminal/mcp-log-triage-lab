@@ -1,0 +1,37 @@
+{
+  "capture": "actual daemon stderr, in-memory journal-shaped adapter",
+  "cleanup": "owned client/daemon reaped, loopback listener unreachable, temporary directory removed",
+  "cli_filter_answers": {
+    "accepted_publickey_count": 1,
+    "all_failures_same_source_as_acceptance": true,
+    "failed_key_attempts": 3
+  },
+  "cli_filter_ms_including_process_start": 13.916,
+  "excluded_non_auth_line_count": 15,
+  "expected_answers": {
+    "accepted_publickey_count": 1,
+    "all_failures_same_source_as_acceptance": true,
+    "failed_key_attempts": 3
+  },
+  "incorrect_citations": 0,
+  "mcp_answers": {
+    "accepted_publickey_count": 1,
+    "all_failures_same_source_as_acceptance": true,
+    "failed_key_attempts": 3
+  },
+  "mcp_session_ms_including_startup": 1667.3,
+  "normalized_rows": 4,
+  "normalized_sha256": "194f965b8ec1048b95563f93a664f1a7e94d8b103aaf0dfca183d343eafe4d07",
+  "openssh": "OpenSSH_10.0p2",
+  "plaintext_filter_answers": {
+    "accepted_publickey_count": 1,
+    "all_failures_same_source_as_acceptance": true,
+    "failed_key_attempts": 3
+  },
+  "protocol": "2025-11-25",
+  "raw_filter_ms": 0.067,
+  "raw_marker_checks": "PASS",
+  "selected_auth_records": 4,
+  "service": "disposable unprivileged OpenSSH loopback",
+  "verified_citations": 4
+}

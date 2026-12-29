@@ -1,0 +1,12 @@
+{"event":"auth_failed","input_kind":"journal","input_line":1,"method":"password","ordinal":1,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"auth_accepted","input_kind":"journal","input_line":2,"method":"publickey","ordinal":2,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"auth_failed","input_kind":"journal","input_line":3,"method":"password","ordinal":3,"reason":"recognized","service":"ssh","source_alias":2}
+{"event":"unparsed","input_kind":"journal","input_line":4,"method":"none","ordinal":4,"reason":"unsupported","service":"unknown","source_alias":0}
+{"event":"unparsed","input_kind":"journal","input_line":5,"method":"none","ordinal":5,"reason":"unsupported","service":"unknown","source_alias":0}
+{"event":"unparsed","input_kind":"journal","input_line":6,"method":"none","ordinal":6,"reason":"unsupported","service":"unknown","source_alias":0}
+{"event":"unparsed","input_kind":"journal","input_line":7,"method":"none","ordinal":7,"reason":"unsupported","service":"unknown","source_alias":0}
+{"event":"firewall_drop","input_kind":"firewall","input_line":1,"method":"none","ordinal":8,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"firewall_allow","input_kind":"firewall","input_line":2,"method":"none","ordinal":9,"reason":"recognized","service":"ssh","source_alias":2}
+{"event":"firewall_drop","input_kind":"firewall","input_line":3,"method":"none","ordinal":10,"reason":"recognized","service":"other","source_alias":3}
+{"event":"unparsed","input_kind":"firewall","input_line":4,"method":"none","ordinal":11,"reason":"unsupported","service":"unknown","source_alias":0}
+{"event":"unparsed","input_kind":"firewall","input_line":5,"method":"none","ordinal":12,"reason":"unsupported","service":"unknown","source_alias":0}

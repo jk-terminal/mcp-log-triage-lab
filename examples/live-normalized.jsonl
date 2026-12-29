@@ -1,0 +1,4 @@
+{"event":"auth_failed","input_kind":"journal","input_line":1,"method":"publickey","ordinal":1,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"auth_failed","input_kind":"journal","input_line":2,"method":"publickey","ordinal":2,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"auth_failed","input_kind":"journal","input_line":3,"method":"publickey","ordinal":3,"reason":"recognized","service":"ssh","source_alias":1}
+{"event":"auth_accepted","input_kind":"journal","input_line":4,"method":"publickey","ordinal":4,"reason":"recognized","service":"ssh","source_alias":1}

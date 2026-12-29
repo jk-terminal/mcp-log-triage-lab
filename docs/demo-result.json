@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "case": "auth-burst",
+      "disposition": "review-required",
+      "physical_lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5
+      ],
+      "rules": [
+        "auth-burst-then-accept",
+        "auth-policy-mismatch"
+      ],
+      "unparsed_lines": []
+    },
+    {
+      "case": "firewall-mismatch",
+      "disposition": "review-required",
+      "physical_lines": [
+        8,
+        9
+      ],
+      "rules": [
+        "unexpected-ssh-allow",
+        "unexpected-ssh-drop"
+      ],
+      "unparsed_lines": []
+    },
+    {
+      "case": "maintenance",
+      "disposition": "incomplete-evidence",
+      "physical_lines": [],
+      "rules": [],
+      "unparsed_lines": [
+        17
+      ]
+    }
+  ],
+  "dataset_lines": 17,
+  "injection_as_data": "PASS",
+  "invalid_calls_refused": 8,
+  "literal_pagination": "PASS",
+  "protocol": "2025-11-25",
+  "tools": [
+    "analyze_case",
+    "get_evidence",
+    "get_policy",
+    "search_evidence"
+  ],
+  "verified_citations": 26
+}

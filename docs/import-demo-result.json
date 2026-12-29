@@ -1,0 +1,16 @@
+{
+  "dataset_sha256": "5abe1a5dd91a485c84981fb5c802f444d7d6e2fa2c9bb9ce119ef35a1b578a28",
+  "deterministic": true,
+  "events": {
+    "auth_accepted": 1,
+    "auth_failed": 2,
+    "firewall_allow": 1,
+    "firewall_drop": 2,
+    "unparsed": 6
+  },
+  "invalid_calls_refused": 6,
+  "protocol": "2025-11-25",
+  "rows": 12,
+  "tools": 3,
+  "verified_citations": 13
+}
